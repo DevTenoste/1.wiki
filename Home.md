@@ -1,8 +1,12 @@
 # A Web project :
 💯 The start of a website 💯 
 
-## Contacts :
-### 🥇 Discord 🥇:
-`Owner`: **Gtx#9543**
+### `Future Goals`:
+### Improve our Css:
+- Learn Animations.
+- Upgrade our Media viewport.
+- Upgrade our Background style, and fonts style.
 
-`Co-Owner`: **wQueize_#9043**
+### Improve our Java-Script :
+- Do better buttons.
+- Do better animations.
